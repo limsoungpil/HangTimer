@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Timer icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30C40.745,30 30,40.745 30,54C30,67.255 40.745,78 54,78C67.255,78 78,67.255 78,54C78,40.745 67.255,30 54,30ZM54,74C42.954,74 34,65.046 34,54C34,42.954 42.954,34 54,34C65.046,34 74,42.954 74,54C74,65.046 65.046,74 54,74Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,43L52,43L52,56L63.5,62.75L65,60.24L55,54.5Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,27L58,27L58,31L50,31Z" />
+</vector>
